@@ -1,0 +1,21 @@
+Top 20 Functions (Exclusive)                                                  Inclusive           Exclusive
+1.  GraphBuilder.Find(int32,int32,int32)                                      50.83%              18.96%
+2.  TensorPrimitives.<Aggregate>g__Vectorized256|73_2(!!0&,!!0&,unsigned i    13.7%               13.7%
+3.  Int32].AddIfNotPresent(!0,int32&)                                         12.61%              9.9%
+4.  Int32]].MoveDownDefaultComparer(value class System.ValueTuple`2<!0,!1>    8.95%               8.95%
+5.  Benchmarks!Program+<>c__DisplayClass0_0.<<Main>$>g__Embed|0(int32)        3.94%               3.94%
+6.  AsyncMethodBuilderCore.Start(!!0&)                                        97.28%              3.26%
+7.  Int32].ToList()                                                           3.52%               3.15%
+8.  Single].CompareAnyKeys(int32,int32)                                       2.23%               2.23%
+9.  GraphBuilder.Distance(int32,int32)                                        10.86%              2.2%
+10. Buffer.MemmoveInternal(unsigned int8&,unsigned int8&,unsigned int)        2.01%               2.01%
+11. Benchmarks!Program+<<Main>$>d__0.MoveNext()                               95.73%              1.92%
+12. GraphBuilder.Prune(int32,class System.Collections.Generic.List`1<int32    18.46%              1.8%
+13. Int32].PickPivotAndPartition(value class System.Span`1<!0>,class Syste    2.32%               1.37%
+14. VectorDistance.Compute(value class System.ReadOnlySpan`1<float32>,valu    15.81%              1.36%
+15. GraphBuilder.Add(int32,int32)                                             75.12%              1.14%
+16. Int32].InsertionSort(value class System.Span`1<!0>,class System.Compar    2.34%               1.07%
+17. SpanHelpers.Memmove(unsigned int8&,unsigned int8&,unsigned int)           0.97%               0.97%
+18. Enumerable.All(class System.Collections.Generic.IEnumerable`1<!!0>,cla    4.91%               0.96%
+19. Int32].IntroSort(value class System.Span`1<!0>,int32,class System.Comp    5.76%               0.9%
+20. TensorPrimitives.Aggregate(value class System.ReadOnlySpan`1<!!0>,valu    14.45%              0.75%

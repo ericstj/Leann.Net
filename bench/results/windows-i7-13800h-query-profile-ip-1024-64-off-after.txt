@@ -1,0 +1,31 @@
+Top 30 Functions (Exclusive)                                                  Inclusive           Exclusive
+1.  Benchmarks!QueryBenchmark+<>c__DisplayClass0_0.<RunAsync>b__0(class Sy    91.15%              90.98%
+2.  Missing Symbol                                                            8.12%               8.12%
+3.  MinimaxCandidates.PopMin()                                                0.19%               0.19%
+4.  Benchmarks!Program+<>c__DisplayClass0_0.<<Main>$>g__Embed|0(int32)        0.17%               0.17%
+5.  Int32].FindItemIndex(!0)                                                  0.13%               0.13%
+6.  Int32]].InsertionSort(value class System.Span`1<!0>)                      0.13%               0.13%
+7.  LeannEmbedder.Validate(value class System.ReadOnlySpan`1<float32>)        0.11%               0.11%
+8.  LeannIndex+<SearchPreparedAsync>d__27.MoveNext()                          91.88%              0.06%
+9.  Int32]].PickPivotAndPartition(value class System.Span`1<!0>)              0.06%               0.06%
+10. Single].FindValue(!0)                                                     0.06%               0.06%
+11. Int32]].IntroSort(value class System.Span`1<!0>,int32)                    0.18%               0%
+12. Int32]].Sort(value class System.Span`1<!0>,class System.Collections.Ge    0.18%               0%
+13. Array.Sort(!!0[],int32,int32,class System.Collections.Generic.ICompare    0.18%               0%
+14. Int32]].Sort(int32,int32,class System.Collections.Generic.IComparer`1<    0.18%               0%
+15. Benchmarks!QueryBenchmark+<>c__DisplayClass0_0.<RunAsync>b__2(class Sy    0.17%               0%
+16. Single]].Fill(value class System.ReadOnlySpan`1<!0>,value class System    0.17%               0%
+17. Single]].ToArray()                                                        0.17%               0%
+18. LeannEmbedder+<GenerateRawAsync>d__10.MoveNext()                          91.15%              0%
+19. LeannEmbedder+<GenerateDistancesAsync>d__11.MoveNext()                    91.26%              0%
+20. LeannIndex+<>c__DisplayClass27_0+<<SearchPreparedAsync>g__Evaluate|0>d    91.32%              0%
+21. LeannIndex+<>c__DisplayClass27_0.<SearchPreparedAsync>g__Evaluate|0(va    91.32%              0%
+22. Benchmarks!QueryBenchmark+<RunAsync>d__0.MoveNext()                       100%                0%
+23. Benchmarks!QueryBenchmark.RunAsync(class System.String[],class System.    100%                0%
+24. Benchmarks!Program+<<Main>$>d__0.MoveNext()                               100%                0%
+25. AsyncMethodBuilderCore.Start(!!0&)                                        100%                0%
+26. Benchmarks!Program.<Main>$(class System.String[])                         100%                0%
+27. Benchmarks!Program.<Main>(class System.String[])                          100%                0%
+28. Threads                                                                   100%                0%
+29. (Non-Activities)                                                          100%                0%
+30. LeannEmbedder.GenerateRawAsync(class System.Collections.Generic.IReadO    91.15%              0%

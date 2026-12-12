@@ -1,0 +1,50 @@
+{
+  "scope": "One fixed alternating-order follow-up; no production changes before evidence",
+  "expectedBaselineAssemblySha256": "453464e019b713c2793ae69f9d9b216d0d0829464ae93ed8818c08e299988503",
+  "workloads": [
+    { "name": "l2-4096-128", "count": 4096, "dimensions": 128, "metric": "l2", "prefix": ".bench-work\\4096-128" },
+    { "name": "ip-1024-64-off", "count": 1024, "dimensions": 64, "metric": "ip", "prefix": ".bench-work\\pq-1024-64" }
+  ],
+  "blockOrders": [
+    ["native", "before", "after"],
+    ["after", "before", "native"],
+    ["before", "native", "after"],
+    ["after", "native", "before"],
+    ["native", "after", "before"],
+    ["before", "after", "native"]
+  ],
+  "workloadOrder": "Listed order on even zero-based blocks, reverse order on odd blocks",
+  "queries": 32,
+  "warmupPasses": 20,
+  "measuredPassesPerBlock": 200,
+  "samplePolicy": "Retain every query sample and every block, without trimming or preferred-outcome reruns",
+  "graphPolicy": "Read-only import of existing native compact graphs; assert unchanged SHA256 and before/after ordered hits, work counts and native result sets",
+  "graphDegree": 16,
+  "constructionComplexity": 80,
+  "searchComplexity": 64,
+  "beamWidth": 1,
+  "k": 10,
+  "checkRelativeDistance": true,
+  "filter": false,
+  "pq": false,
+  "threads": 1,
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "DOTNET_TieredCompilation": "0",
+    "DOTNET_gcServer": "0",
+    "DOTNET_gcConcurrent": "0"
+  },
+  "profiling": {
+    "implementations": ["before", "after"],
+    "workloads": "Both listed workloads, one run each after timing blocks",
+    "warmupPasses": 20,
+    "measuredPasses": 4000,
+    "sampleDurationSeconds": 3,
+    "method": "Attach dotnet-trace after graph load, query generation and warmup. Release query phase before attaching; require trace to end before query phase ends. No construction or exact scans occur. Callback time/allocation instrumentation only in these separate profiling runs.",
+    "allocationEvidence": "Current-thread bytes per timed query; separately instrument callback bytes/time only during profiling; retain GC counts. No allocation-type guesses from unresolved sample symbols."
+  },
+  "decision": "Only a source-level removable cost evidenced by query-phase profiles/allocation data justifies another surgical production change. Otherwise quantify residual and finish. Any production change requires correctness/format/pack and one complete matched 12-mode run."
+}

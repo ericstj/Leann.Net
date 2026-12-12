@@ -1,0 +1,36 @@
+Top 35 Functions (Exclusive)                                                  Inclusive           Exclusive
+1.  Benchmarks!QueryBenchmark+<>c__DisplayClass0_0.<RunAsync>b__0(class Sy    92.03%              91.9%
+2.  Missing Symbol                                                            7.02%               7.02%
+3.  MinimaxCandidates.PopMin()                                                0.22%               0.22%
+4.  LeannIndex+<SearchPreparedAsync>d__27.MoveNext()                          92.98%              0.17%
+5.  Enumerable.Count(class System.Collections.Generic.IEnumerable`1<!!0>,c    0.12%               0.12%
+6.  Benchmarks!Program+<>c__DisplayClass0_0.<<Main>$>g__Embed|0(int32)        0.07%               0.07%
+7.  Int32].InOrderTreeWalk(class System.Collections.Generic.TreeWalkPredic    0.07%               0.07%
+8.  Single].PartialQuickSort(int32[],int32,int32,int32,int32)                 0.06%               0.06%
+9.  Int32].ComputeKeys(!0[],int32)                                            0.06%               0.06%
+10. Array.Copy(class System.Array,class System.Array,int32)                   0.06%               0.06%
+11. Benchmarks!QueryBenchmark+<>c__DisplayClass0_0.<RunAsync>b__2(class Sy    0.13%               0.06%
+12. CastHelpers.IsInstanceOfInterface(void*,class System.Object)              0.06%               0.06%
+13. TensorPrimitives.<Aggregate>g__Vectorized256|73_2(!!0&,!!0&,unsigned i    0.05%               0.05%
+14. Single].FindValue(!0)                                                     0.04%               0.04%
+15. AsyncMethodBuilderCore.Start(!!0&)                                        100%                0.03%
+16. __Canon].Fill(class Iterator`1<!0>,value class System.Span`1<!1>,class    0.13%               0%
+17. Int32].MoveNext()                                                         0.04%               0%
+18. __Canon].ToArray()                                                        0.13%               0%
+19. Enumerable.ICollectionToArray(class System.Collections.Generic.ICollec    0.07%               0%
+20. Int32].CopyTo(!0[],int32,int32)                                           0.07%               0%
+21. TensorPrimitives.Aggregate(value class System.ReadOnlySpan`1<!!0>,valu    0.05%               0%
+22. Enumerable.ToArray(class System.Collections.Generic.IEnumerable`1<!!0>    0.06%               0%
+23. VectorDistance.Compute(float32[],float32[],value class LeannNet.LeannM    0.05%               0%
+24. LeannIndex+<>c__DisplayClass27_0.<SearchPreparedAsync>b__5(int32)         0.04%               0%
+25. Single]].MoveNext()                                                       0.13%               0%
+26. __Canon].PreallocatingToArray(int32)                                      0.13%               0%
+27. Int32].UnionWith(class System.Collections.Generic.IEnumerable`1<!0>)      0.1%                0%
+28. Int32].AddIfNotPresent(!0,int32&)                                         0.06%               0%
+29. (Non-Activities)                                                          100%                0%
+30. Threads                                                                   100%                0%
+31. Benchmarks!Program.<Main>(class System.String[])                          100%                0%
+32. Benchmarks!Program.<Main>$(class System.String[])                         100%                0%
+33. Benchmarks!Program+<<Main>$>d__0.MoveNext()                               100%                0%
+34. Benchmarks!QueryBenchmark.RunAsync(class System.String[],class System.    100%                0%
+35. Int32].Resize(int32,bool)                                                 0.06%               0%

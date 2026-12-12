@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+artifacts/
+.upstream/
+.oracle-work/
+.bench-work/
+.vs/
+.idea/
+*.user
+*.suo
+*.nupkg
+*.snupkg
+*.leann
+TestResults/
+BenchmarkDotNet.Artifacts/
+__pycache__/
+*.pyc

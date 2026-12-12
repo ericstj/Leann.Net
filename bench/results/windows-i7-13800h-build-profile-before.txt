@@ -1,0 +1,21 @@
+Top 20 Functions (Exclusive)                                                  Inclusive           Exclusive
+1.  GraphBuilder.Find(int32,int32,int32)                                      50.1%               19.78%
+2.  TensorPrimitives.<Aggregate>g__Vectorized256|73_2(!!0&,!!0&,unsigned i    14.03%              14.03%
+3.  Int32].AddIfNotPresent(!0,int32&)                                         13.8%               10.83%
+4.  Int32]].MoveDownDefaultComparer(value class System.ValueTuple`2<!0,!1>    8.8%                8.8%
+5.  Benchmarks!Program+<>c__DisplayClass0_0.<<Main>$>g__Embed|0(int32)        3.79%               3.79%
+6.  Single].CompareAnyKeys(int32,int32)                                       3.18%               3.18%
+7.  Buffer.MemmoveInternal(unsigned int8&,unsigned int8&,unsigned int)        2.31%               2.31%
+8.  AsyncMethodBuilderCore.Start(!!0&)                                        97.41%              2.31%
+9.  GraphBuilder.Add(int32,int32)                                             75.91%              2.25%
+10. GraphBuilder.Distance(int32,int32)                                        1.65%               1.65%
+11. GraphBuilder.Prune(int32,class System.Collections.Generic.List`1<int32    18.16%              1.6%
+12. Int32].ToList()                                                           1.6%                1.42%
+13. Int32].PickPivotAndPartition(value class System.Span`1<!0>,class Syste    2.84%               1.38%
+14. Int32].InsertionSort(value class System.Span`1<!0>,class System.Compar    3.05%               1.33%
+15. LeannIndex+<SearchPreparedAsync>d__27.MoveNext()                          4.75%               1.32%
+16. Benchmarks!Program+<>c__DisplayClass0_0.<<Main>$>g__Distance|3(float32    1.01%               1.01%
+17. GraphBuilder+<>c__DisplayClass15_1.<Prune>b__2(int32)                     4.18%               1%
+18. Int32].Resize(int32,bool)                                                 2.97%               0.99%
+19. VectorDistance.Compute(float32[],float32[],value class LeannNet.LeannM    15.31%              0.81%
+20. Int32].IntroSort(value class System.Span`1<!0>,int32,class System.Comp    6.55%               0.66%

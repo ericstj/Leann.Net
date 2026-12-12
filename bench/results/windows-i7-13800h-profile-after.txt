@@ -1,0 +1,31 @@
+Top 30 Functions (Exclusive)                                                  Inclusive           Exclusive
+1.  Missing Symbol                                                            19.3%               19.3%
+2.  Buffer.MemmoveInternal(unsigned int8&,unsigned int8&,unsigned int)        18.8%               18.8%
+3.  Benchmarks!Program+<>c__DisplayClass0_0.<<Main>$>g__Embed|0(int32)        15.79%              15.79%
+4.  LeannIndex+<SearchPreparedAsync>d__27.MoveNext()                          76.57%              7.29%
+5.  LeannEmbedder.Validate(value class System.ReadOnlySpan`1<float32>)        6.28%               6.28%
+6.  LeannPqData.CreateLookup(value class System.ReadOnlySpan`1<float32>,bo    5.99%               4.69%
+7.  MinimaxCandidates.PopMin()                                                4.01%               4.01%
+8.  Int32].FindItemIndex(!0)                                                  1.78%               1.78%
+9.  LeannPqData.Distance(int32,float32[])                                     1.51%               1.51%
+10. TensorPrimitives.<Aggregate>g__Vectorized256|73_2(!!0&,!!0&,unsigned i    1.42%               1.42%
+11. Int32].AddIfNotPresent(!0,int32&)                                         1.65%               1.41%
+12. AsyncMethodBuilderCore.Start(!!0&)                                        99.5%               1.35%
+13. SpanHelpers.IndexOfAnyExceptInRange(!!0&,!!0,!!0,int32)                   1.31%               1.31%
+14. Int32]].AddIfNotPresent(!0)                                               1.26%               1.22%
+15. MinimaxCandidates.Push(int32,float32)                                     1.1%                1.1%
+16. LeannIndex+<>c__DisplayClass27_0+<<SearchPreparedAsync>g__Evaluate|0>d    28.95%              1%
+17. Single].FindValue(!0)                                                     0.93%               0.93%
+18. MinimaxCandidates.CountBelow(float32)                                     0.82%               0.82%
+19. Int32]].DoRemove(!0)                                                      0.83%               0.8%
+20. Single].TryInsert(!0,!1,value class System.Collections.Generic.Inserti    1.52%               0.77%
+21. Int32].PickPivotAndPartition(value class System.Span`1<!0>)               0.63%               0.63%
+22. Int32].InsertionSort(value class System.Span`1<!0>)                       0.55%               0.55%
+23. LeannEmbedder+<GenerateDistancesAsync>d__11.MoveNext()                    25.43%              0.52%
+24. Number.TryParseBinaryIntegerStyle(value class System.ReadOnlySpan`1<!!    0.42%               0.42%
+25. Int32]].PickPivotAndPartition(value class System.Span`1<!0>)              0.42%               0.42%
+26. SpanHelpers.Memmove(unsigned int8&,unsigned int8&,unsigned int)           0.38%               0.38%
+27. LeannEmbedder+<GenerateRawAsync>d__10.MoveNext()                          16.68%              0.33%
+28. Int32]].InsertionSort(value class System.Span`1<!0>)                      0.31%               0.31%
+29. JavaScriptEncoder.get_Default()                                           0.29%               0.29%
+30. LeannEmbedder.GenerateRawAsync(class System.Collections.Generic.IReadO    17.11%              0.29%
